@@ -4,7 +4,7 @@
 
 <br/>
 
-<sub>Philadelphia · Full-stack builder · VFX + AI · Founder of <a href="https://realityshifting.tech">Reality Shifting Tech</a></sub>
+<sub>Philadelphia · Full-stack builder · VFX + AI · Founder of <a href="https://realityshiftingtech.com">Reality Shifting Tech</a></sub>
 
 <br/><br/>
 
@@ -196,7 +196,7 @@
 
 ### 📬 Connect
 
-[![Website](https://img.shields.io/badge/-realityshifting.tech-06B6D4?style=flat-square&logo=vercel&logoColor=white)](https://realityshifting.tech)
+[![Website](https://img.shields.io/badge/-realityshiftingtech.com-06B6D4?style=flat-square&logo=vercel&logoColor=white)](https://realityshiftingtech.com)
 [![X](https://img.shields.io/badge/-@eliaseffects-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/eliaseffects)
 [![Instagram](https://img.shields.io/badge/-@elias.effects-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/elias.effects)
 [![YouTube](https://img.shields.io/badge/-@elias.effects-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@elias.effects)
